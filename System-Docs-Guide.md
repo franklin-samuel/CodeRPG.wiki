@@ -41,16 +41,14 @@ XP é atribuído ao usuário sempre que uma atividade registrada no GitHub ocorr
 ### 5.2 XP de Skills
 No caso de commits, o sistema analisa automaticamente:
 - Linguagem utilizada
-- Framework predominante
 A partir disso, XP é atribuído para:
 - Skill de linguagem
-- Skill de framework
 Skills sobem de nível individualmente.
 ### 5.3 Skills com Nível
 Somente:
 - Linguagens
-- Frameworks
 ### 5.4 Skills sem Nível
+- Frameworks
 - Banco de dados
 - Cloud
 - Tools
